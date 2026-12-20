@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ListeCourses.AppWebAspNetCoreMvcAvecEfCore/ListeCourses.AppWebAspNetCoreMvcAvecEfCore.csproj" />
+  <Project Path="ListeCourses.DataAccess/ListeCourses.DataAccess.csproj" />
+  <Project Path="ListeCourses.Models/ListeCourses.Models.csproj" />
+</Solution>

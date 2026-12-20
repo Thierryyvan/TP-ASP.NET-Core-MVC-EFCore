@@ -1,0 +1,32 @@
+﻿@model ListeCourses.Models.ListeCourse
+
+@{
+    ViewData["Title"] = "Modifier une course";
+}
+
+<h1>Supprimer une course</h1>
+
+<h3>Voulez-vous vraiment supprimer cette course ?</h3>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Identifiant</dt>
+        <dd class="col-sm-10">@Model.IdObjet</dd>
+
+        <dt class="col-sm-2">Libellé</dt>
+        <dd class="col-sm-10">@Model.Libelle</dd>
+
+        <dt class="col-sm-2">Quantité</dt>
+        <dd class="col-sm-10">@Model.Quantite</dd>
+    </dl>
+
+    <form asp-action="Delete" method="post">
+        <input type="hidden" asp-for="IdObjet" />
+
+        <button type="submit" class="btn btn-danger">
+            Confirmer la suppression
+        </button>
+
+        <a asp-action="Index" class="btn btn-secondary">Annuler</a>
+    </form>
+</div>

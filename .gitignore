@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compilation .NET
+[Bb]in/
+[Oo]bj/
+
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Secrets et configurations locales
+appsettings.Development.json

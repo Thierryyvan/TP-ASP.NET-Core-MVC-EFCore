@@ -1,0 +1,60 @@
+﻿@model IEnumerable<ListeCourses.Models.ListeCourse>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["Success"]
+    </div>
+}
+
+@{
+    ViewData["Title"] = "Liste des courses";
+}
+
+<h1>Liste des courses</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">
+        Ajouter une course
+    </a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Identifiant</th>
+            <th>Libellé</th>
+            <th>Quantité</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var course in Model)
+        {
+            <tr>
+                <td>@course.IdObjet</td>
+                <td>@course.Libelle</td>
+                <td>@course.Quantite</td>
+                <td>
+                    <a asp-action="Details"
+                       asp-route-id="@course.IdObjet"
+                       class="btn btn-info">
+                        Détails
+                    </a>
+
+                    <a asp-action="Edit"
+                       asp-route-id="@course.IdObjet"
+                       class="btn btn-warning">
+                        Modifier
+                    </a>
+
+                    <a asp-action="Delete"
+                       asp-route-id="@course.IdObjet"
+                       class="btn btn-danger">
+                        Supprimer
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

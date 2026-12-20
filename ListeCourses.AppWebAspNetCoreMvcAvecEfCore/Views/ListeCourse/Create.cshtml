@@ -1,0 +1,30 @@
+﻿@model ListeCourses.AppWebAspNetCoreMvcAvecEfCore.Models.ListeCourseViewModel
+
+@{
+    ViewData["Title"] = "Ajouter unecourse";
+}
+
+<h1>Ajouter une course</h1>
+
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label asp-for="Libelle"></label>
+        <input asp-for="Libelle" />
+        <span asp-validation-for="Libelle"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Quantite" class="control-label">Quantité</label>
+        <input asp-for="Quantite" class="form-control" />
+        <span asp-validation-for="Quantite" class="text-danger"></span>
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">Ajouter</button>
+    <a asp-action="Index" class="btn btn-secondary">Annuler</a>
+
+    @section Scripts {
+        @{
+            await Html.RenderPartialAsync("_ValidationScriptsPartial");
+        }
+    }
+</form>

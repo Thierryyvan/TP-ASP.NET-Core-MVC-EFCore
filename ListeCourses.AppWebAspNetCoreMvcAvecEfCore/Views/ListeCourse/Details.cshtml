@@ -1,0 +1,26 @@
+﻿@model ListeCourses.Models.ListeCourse
+
+@{
+    ViewData["Title"] = "Détails de l'article";
+}
+
+<h1>Détails de l'article</h1>
+
+<div>
+    <h4>Liste de courses</h4>
+    <hr />
+
+    <dl class="row">
+        <dt class="col-sm-2">Identifiant</dt>
+        <dd class="col-sm-10">@Model.IdObjet</dd>
+
+        <dt class="col-sm-2">Libellé</dt>
+        <dd class="col-sm-10">@Model.Libelle</dd>
+
+        <dt class="col-sm-2">Quantité</dt>
+        <dd class="col-sm-10">@Model.Quantite</dd>
+    </dl>
+</div>
+
+<a asp-action="Edit" asp-route-id="@Model.IdObjet">Modifier</a> |
+<a asp-action="Index">Retour à la liste</a>
